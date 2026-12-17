@@ -65,6 +65,63 @@ Works with Claude, Claude Desktop, Claude Code, ChatGPT and Codex. More:
 [lazyfrog.dev/docs](https://lazyfrog.dev/docs). Is LazyFrog itself up:
 [lazyfrog.dev/status](https://lazyfrog.dev/status).
 
+## What the connector's tools can do
+
+The skills only guide your AI. The LazyFrog connector (`https://mcp.lazyfrog.dev/mcp`) has the
+tools, and some of them act on things outside the chat. In plain words, here is everything they
+can send, publish, delete, pay for or change access to. Every tool is labelled read-only or not,
+and every tool that changes something also has a read-only twin, so your AI can look without
+changing anything.
+
+**Send**
+- `support` sends a support request or a reply to the LazyFrog team by email, only when you asked
+  for it and saw the text.
+- `email` sends one test email to you, from your app's own email provider.
+- `message` drafts an email to one of your app's customers. LazyFrog sends it from your project's
+  address only after you approve it (and can edit it) in your LazyFrog account. The AI itself
+  sends nothing.
+- `project` (transfer) emails the person you are giving a project to, so they can accept it.
+- `exec` and `http_request` run commands and requests in your project, and your app's own code can
+  send mail or call other services.
+
+**Publish**
+- `deploy` publishes your project to its public live address, puts an earlier version back live,
+  or schedules a publish. It replaces the live site. Your AI publishes only when you ask it to in
+  the conversation, and a publish that would delete live data also needs your approval in your
+  LazyFrog account.
+- `domain` connects your own domain to the live site, changes which address is the main one, and
+  disconnects a domain.
+- `project` (archive) takes a live site offline; unarchive brings it back.
+
+**Delete or replace**
+- `project` deletes a project (you approve it in your account; it stays in the Trash for 7 days)
+  and deletes export files.
+- `db` and `db_query` change the project's database and can delete or overwrite data. A snapshot
+  is taken first, and changes to the live database need confirmation.
+- `fs_write`, `fs_edit`, `routing`, `look`, `service`, `exec` and `git` change, replace or remove
+  files and settings in your project. `git` can push to a git host you connect.
+- `secrets` stores, replaces and deletes your project's secret values; the values are never shown
+  to your AI.
+- `forms` deletes form entries or marks them as spam.
+- `ai` stores and removes the keys your app uses for an AI provider.
+- `snapshot` puts the project back to an earlier state; the state it replaces is kept.
+
+**Pay**
+- Nothing in the connector pays for anything or takes money. Plans are chosen and paid for only in
+  your LazyFrog account, never in the chat.
+- `payments` connects your own Stripe account to your app, so your app can take payments from its
+  customers. It starts no payment and charges nobody.
+- `images` creates images with your own image provider's key, so that provider may bill you for
+  them, as it would anywhere else.
+
+**Change access**
+- `project` (transfer) gives a project to another LazyFrog account once they accept, and
+  `project` (settings) changes who can see a project's preview (its password and visibility).
+- `domain` changes which addresses serve your site.
+- Your AI can't invite collaborators to your account or change their roles; you do that in your
+  account. You connect and disconnect AIs
+  yourself, in your account under Connected AIs.
+
 ## Plans
 
 Free is for building and trying: one project with a database, snapshots and a preview at its own
