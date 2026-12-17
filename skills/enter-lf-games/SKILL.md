@@ -1,6 +1,6 @@
 ---
 name: enter-lf-games
-description: Enter a published game in LF Games, LazyFrog's yearly game jam, or another LazyFrog event. Use when the person built a game on LazyFrog and wants to enter it, asks which events are open or which categories there are, or asks about their entry.
+description: Help the person enter a published game in LF Games, LazyFrog's yearly game jam, or another LazyFrog event: you prepare the entry and hand over a link, and the person presses Enter themselves. Use when the person built a game on LazyFrog and wants to enter it, asks which events are open or which categories there are, or asks about their entry.
 ---
 
 # Enter LF Games

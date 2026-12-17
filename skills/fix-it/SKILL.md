@@ -1,6 +1,6 @@
 ---
 name: fix-it
-description: Fix a specific problem on a LazyFrog site or app without redesigning it. Use when the person reports something broken or wrong ("the button does nothing", "the photo is missing", "it's broken on phones"), when a check found problems, or when they ask you to "polish" or "clean up" the site.
+description: Fix a specific problem on a LazyFrog site or app without redesigning it. Use when the person reports something broken or wrong ("the button does nothing", "the photo is missing", "it's broken on phones"), when a check found problems and the person wants them fixed, or when they ask you to "polish" or "clean up" the site.
 ---
 
 # Fix it
