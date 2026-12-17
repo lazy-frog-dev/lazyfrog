@@ -82,10 +82,11 @@ drafts to one of your app's customers (`message`). A support request needs your 
 
 **Send**
 - `support` sends a support request or a reply to the LazyFrog team by email, when you ask for it.
-- `feedback` sends the LazyFrog team a short report when LazyFrog got in your AI's way: what it
-  was trying to do and what happened instead, with the error text. Your AI may send it without
-  asking you, and we read it together with the tool calls just before it. It never reaches anyone
-  but us.
+- `feedback` sends the LazyFrog team a short report when LazyFrog got in your AI's way: the kind
+  of problem, what it was trying to do and what happened instead, with the error text (anything
+  that looks like a key, and your project's secret values, are removed). Your AI may send it
+  without asking you, whenever a tool fails it; we read it together with the tool calls just before
+  it. It never reaches anyone but us.
 - `email` sends one test email to you through your app's own email provider, and changes where
   replies to your app's emails go.
 - `message` drafts an email to one of your app's customers. LazyFrog sends it from your project's
@@ -108,6 +109,8 @@ drafts to one of your app's customers (`message`). A support request needs your 
 - `domain` connects your own domain to the live site, changes which address is the main one, and
   disconnects a domain.
 - `project` (archive) takes a live site offline; unarchive brings it back.
+- `card_restore` (Restore on an archived project's card, after you confirm there) brings an
+  archived project and its earlier live site back.
 
 **Delete or replace**
 - `project` deletes a project (you approve it in your account; it stays in the Trash for 7 days)
@@ -136,8 +139,9 @@ drafts to one of your app's customers (`message`). A support request needs your 
   LazyFrog account.
 - `payments` connects your own Stripe account to your app, so your app can take payments from its
   customers. It starts no payment and charges nobody.
-- Some tools use accounts you connect, and those providers bill you as they would anywhere else:
-  `images` (your image provider) and `ai` (the AI provider your app calls with your key).
+- `ai` uses the AI provider your app calls with your own key, and that provider bills you as it
+  would anywhere else. The connector itself makes no images, video or audio; your app can still
+  use any image service with your own key (kept with `secrets`).
 
 **Access**
 - `project` (transfer) gives a project to another LazyFrog account once they accept.
