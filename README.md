@@ -82,11 +82,12 @@ drafts to one of your app's customers (`message`). A support request needs your 
 
 **Send**
 - `support` sends a support request or a reply to the LazyFrog team by email, when you ask for it.
-- `feedback` sends the LazyFrog team a short report when LazyFrog got in your AI's way: the kind
-  of problem, what it was trying to do and what happened instead, with the error text (anything
-  that looks like a key, and your project's secret values, are removed). Your AI may send it
-  without asking you, whenever a tool fails it; we read it together with the tool calls just before
-  it. It never reaches anyone but us.
+- `feedback` sends the LazyFrog team a short problem report or suggestion when LazyFrog got in
+  your AI's way: a tool couldn't do what was needed, the guide or an error misled it, something
+  was missing, a bug, or an idea. It says the kind, what your AI was trying to do and what happened
+  instead, with the error text (anything that looks like a key, and your project's secret values,
+  are removed). Your AI may send it without asking you; we read it together with the tool calls
+  just before it. It never reaches anyone but us.
 - `email` sends one test email to you through your app's own email provider, and changes where
   replies to your app's emails go.
 - `message` drafts an email to one of your app's customers. LazyFrog sends it from your project's
@@ -174,7 +175,8 @@ The skills are text only: they run no code and send nothing themselves. Everythi
 the **LazyFrog connector** at `https://mcp.lazyfrog.dev/mcp`, signed in as you: what you ask your
 AI to build or check (code, files, database queries and their answers, settings) travels between
 your AI app and **your LazyFrog account**, and stays in your account and your projects. LazyFrog
-never sees your conversation with your AI, only the tool calls it makes, and doesn't sell or share
+never sees your conversation with your AI, only the tool calls it makes and what they carry, such
+as your words when you approve a plan and problem reports, and doesn't sell or share
 personal data for advertising. Secret values (keys, passwords) are kept out of what the tools return to your AI.
 Details: [privacy policy](https://lazyfrog.dev/legal/privacy) ·
 [terms](https://lazyfrog.dev/legal/terms) ·
